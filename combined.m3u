@@ -123,6 +123,8 @@ https://183.giatvcdn.com/giatvplayout7/giatv-209362/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-209412/playlist.m3u8
 #EXTINF:-1,MUX SPORTS
 https://183.giatvcdn.com/giatvplayout7/giatv-209395/playlist.m3u8
+#EXTINF:-1 tvg-id="Myx.ph@SD" tvg-logo="https://i.imgur.com/pbHuUuV.png" group-title="Music",Myx
+https://tinyurl.com/MYXTVPH
 #EXTINF:-1 tvg-name="NBA TV" group-title="Sports",NBA TV
 https://cdn1.ayitistream.com/NBATV/index.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon" group-title="Kids",Nickelodeon
